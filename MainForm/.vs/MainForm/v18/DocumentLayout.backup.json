@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Group 6\\Group 6\\Source code\\MainForm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{07193578-C6E3-4B43-9117-B45984367A5D}|MainForm\\MainForm.csproj|e:\\group 6\\group 6\\source code\\mainform\\mainform\\mainform.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{07193578-C6E3-4B43-9117-B45984367A5D}|MainForm\\MainForm.csproj|solutionrelative:mainform\\mainform.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.csproj",
+              "DocumentMoniker": "E:\\Group 6\\Group 6\\Source code\\MainForm\\MainForm\\MainForm.csproj",
+              "RelativeDocumentMoniker": "MainForm\\MainForm.csproj",
+              "ToolTip": "E:\\Group 6\\Group 6\\Source code\\MainForm\\MainForm\\MainForm.csproj",
+              "RelativeToolTip": "MainForm\\MainForm.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-04T00:33:41.045Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

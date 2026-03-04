@@ -1,0 +1,52 @@
+D:\C#Practice\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.exe
+D:\C#Practice\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.dll.config
+D:\C#Practice\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.deps.json
+D:\C#Practice\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.runtimeconfig.json
+D:\C#Practice\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.dll
+D:\C#Practice\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.pdb
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.csproj.GenerateResource.cache
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.AssemblyInfoInputs.cache
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.AssemblyInfo.cs
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.csproj.CoreCompileInputs.cache
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.dll
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\refint\MainForm.dll
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.pdb
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.genruntimeconfig.cache
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\ref\MainForm.dll
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.MainForm.resources
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.Properties.Resources.resources
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\UseCaseDemo1.UAW.resources
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\UseCaseDemo1.UCP.resources
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\UseCaseDemo1.UUCW.resources
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\Functionpoint_demo1.VAF.resources
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\Functionpoint_demo1.Functionpoint.resources
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\loc_form.Loc_Form.resources
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\DRE.DRE2.resources
+D:\C#Practice\MainForm\MainForm\obj\Debug\net8.0-windows\evmForm.EVM.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.exe
+E:\Group 6\Group 6\Source code\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.dll.config
+E:\Group 6\Group 6\Source code\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.deps.json
+E:\Group 6\Group 6\Source code\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.runtimeconfig.json
+E:\Group 6\Group 6\Source code\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.dll
+E:\Group 6\Group 6\Source code\MainForm\MainForm\bin\Debug\net8.0-windows\MainForm.pdb
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\DRE.DRE2.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\evmForm.EVM.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\Functionpoint_demo1.Functionpoint.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\loc_form.Loc_Form.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.MainForm.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.Properties.Resources.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\UseCaseDemo1.UAW.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\UseCaseDemo1.UCP.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\UseCaseDemo1.UUCW.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\Functionpoint_demo1.VAF.resources
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.csproj.GenerateResource.cache
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.GeneratedMSBuildEditorConfig.editorconfig
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.AssemblyInfoInputs.cache
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.AssemblyInfo.cs
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.csproj.CoreCompileInputs.cache
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.dll
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\refint\MainForm.dll
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.pdb
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\MainForm.genruntimeconfig.cache
+E:\Group 6\Group 6\Source code\MainForm\MainForm\obj\Debug\net8.0-windows\ref\MainForm.dll
